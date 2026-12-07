@@ -104,7 +104,7 @@ function authView() {
   let reg = false;
   const draw = () => {
     app.innerHTML = `<div class="card auth"><h1>${reg ? 'Create account' : 'Log in'}</h1>
-      <p class="mut">${reg ? 'Use your UTeM email.' : 'Demo: ahmad@utem.edu.my or admin@utem.edu.my, password: password'}</p>
+      <p class="mut">${reg ? 'Use your UTeM email.' : 'Sign in with your UTeM email and password.'}</p>
       ${reg ? `<label>Full name</label><input id="n">
       <label>Faculty or Staff</label><select id="f"><option value="">Choose one...</option>${FACULTIES.map((f) => `<option>${f}</option>`).join('')}</select>` : ''}
       <label>Email</label><input id="e" type="email"><label>Password</label><input id="p" type="password">
